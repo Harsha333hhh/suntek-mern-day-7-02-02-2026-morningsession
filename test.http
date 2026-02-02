@@ -1,0 +1,74 @@
+// read all users 
+GET http://localhost:4000/user-api/users
+
+###read user by object id 
+
+GET http://localhost:4000/user-api/users/697dbc1e848b78c34a60d248
+
+###create user 
+
+POST http://localhost:4000/user-api/users
+Content-Type: application/json
+
+{
+    "username":"goat",
+    "password":"sheep",
+    "age":18
+}
+
+###update user 
+
+PUT  http://localhost:4000/user-api/users/697dbc1e848b78c34a60d248
+Content-Type: application/json
+
+{
+    "username":"Harsha",
+    "password":123456,
+    "age":30
+}
+###delete user
+
+DELETE http://localhost:4000/user-api/users/697dbc1e848b78c34a60d248
+
+###get product
+
+GET http://localhost:4000/product-api/product
+
+
+###create a product
+POST http://localhost:4000/product-api/product
+Content-Type: application/json
+
+{
+    "pid":2015,
+    "pname":"phone",
+    "price":2000
+}
+
+###get product by id
+
+GET http://localhost:4000/product-api/product/697f394ddeab731c010ffea1
+
+### delete product
+DELETE http://localhost:4000/product-api/product/697f394ddeab731c010ffea1
+
+
+// week 4 
+
+### read users by filtering using projection 
+GET http://localhost:4000/user-api/users
+
+###user authentication request
+POST http://localhost:4000/user-api/auth
+Content-Type: application/json
+
+{
+    "username":"goat",
+    "password":"sheep"
+}
+
+###request for protected route 
+
+GET http://localhost:4000/user-api/test
+// tokens willl send automatically and no need to send manually when stored in cookies 
+

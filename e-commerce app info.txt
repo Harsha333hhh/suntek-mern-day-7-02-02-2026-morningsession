@@ -1,0 +1,3 @@
+// new schema of e commerce app
+//User{name,email,password,cart:[]}
+//product:{productname,price,brand}
